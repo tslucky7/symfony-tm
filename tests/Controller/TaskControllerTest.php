@@ -9,7 +9,7 @@ final class TaskControllerTest extends WebTestCase
     public function testIndex(): void
     {
         $client = static::createClient();
-        $client->request('GET', '/');
+        $client->request('GET', '/tasks');
 
         self::assertResponseIsSuccessful();
     }

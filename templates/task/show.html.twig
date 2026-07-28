@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ task.title }}{% endblock %}
+
+{% block body %}
+<div class="example-wrapper">
+    <p><a href="{{ path('task_index') }}">← 一覧に戻る</a></p>
+
+    <h1>{{ task.title }}</h1>
+
+    <p>{{ task.description }}</p>
+
+    <p>
+        状態:
+        {% if task.done %}
+            完了
+        {% else %}
+            未完了
+        {% endif %}
+    </p>
+</div>
+{% endblock %}

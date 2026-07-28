@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}タスクを作成{% endblock %}
+
+{% block body %}
+<div class="example-wrapper">
+    <p><a href="{{ path('task_index') }}">← 一覧に戻る</a></p>
+
+    <h1>タスクを作成</h1>
+
+    {# 見た目だけのフォーム。送信処理はまだ実装しない #}
+    <form method="post" action="{{ path('task_index') }}">
+        <p>
+            <label for="task_title">タイトル</label><br>
+            <input type="text" id="task_title" name="title">
+        </p>
+
+        <p>
+            <label for="task_description">説明</label><br>
+            <textarea id="task_description" name="description"></textarea>
+        </p>
+
+        <button type="submit">作成</button>
+    </form>
+</div>
+{% endblock %}
